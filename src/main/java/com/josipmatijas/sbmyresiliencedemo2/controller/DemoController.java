@@ -21,7 +21,7 @@ public class DemoController {
         return Map.of(
             "status", "success",
             "message", "Request processed",
-            "data", result
+            "data", result != null ? result : "null"
         );
     }
 
